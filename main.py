@@ -1,3 +1,1 @@
-saludo = 'Hello! UVEG :)'
-
-print(saludo)
+print('Hello UVEG :)')
