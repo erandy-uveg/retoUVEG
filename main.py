@@ -1,1 +1,3 @@
-print('Hello UVEG :)')
+saludo = 'Hello '
+escuela = 'UVEG'
+print(saludo + escuela)
